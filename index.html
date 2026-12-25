@@ -1,0 +1,46 @@
+# كود الواجهة التفاعلية - شركة المايسترو الكرتوني
+
+## 1. الهيكل المعماري للواجهة (HTML)
+```html
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <title>واجهة مكتب شركة المايسترو الكرتوني</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header class="maestro-header">
+        <h1>شركة المايسترو الكرتوني</h1>
+        <nav>
+            <a href="#home">الرئيسية</a>
+            <a href="#projects">المشاريع</a>
+            <a href="#contact">تواصل معنا</a>
+        </nav>
+    </header>
+    <main>
+        <section class="hero-section">
+            <h2>عالم الرسوم المتحركة الاحترافية</h2>
+            <button id="interactiveBtn" class="cta-button">استكشف المشاريع</button>
+        </section>
+    </main>
+    <script src="script.js"></script>
+</body>
+</html>
+```
+
+## 2. التنسيقات (CSS)
+```css
+:root { --primary: #ff6b6b; --dark: #2d3436; }
+body { font-family: 'Cairo', sans-serif; background: #f9f9f9; color: var(--dark); margin: 0; }
+.maestro-header { background: var(--dark); color: white; padding: 1.5rem; display: flex; justify-content: space-between; align-items: center; }
+.hero-section { text-align: center; padding: 4rem 2rem; }
+.cta-button { background: var(--primary); color: white; border: none; padding: 0.8rem 2rem; border-radius: 30px; cursor: pointer; }
+```
+
+## 3. السكريبت التفاعلي (JavaScript)
+```js
+document.getElementById('interactiveBtn')?.addEventListener('click', () => {
+    alert('مرحباً بك في مكتب شركة المايسترو الكرتوني!');
+});
+```
